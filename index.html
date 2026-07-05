@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HYDROGUARD Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2><i class="fa-solid fa-droplet"></i> HYDROGUARD</h2>
+
+        <ul>
+
+            <li><a href="#"><i class="fa fa-home"></i> Dashboard</a></li>
+
+            <li><a href="#"><i class="fa fa-water"></i> Water Tank</a></li>
+
+            <li><a href="#"><i class="fa fa-microchip"></i> Sensor</a></li>
+
+            <li><a href="#"><i class="fa fa-gear"></i> Settings</a></li>
+
+        </ul>
+
+    </div>
+
+    <div class="main">
+
+        <header>
+
+            <h1>Smart Water Tank Management System</h1>
+
+            <p id="time"></p>
+
+        </header>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Water Level</h3>
+
+                <h2 id="waterLevel">75%</h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Water Height</h3>
+
+                <h2 id="waterHeight">120 cm</h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Motor Status</h3>
+
+                <h2 id="motorStatus">ON</h2>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Tank Status</h3>
+
+                <h2 id="tankStatus">NORMAL</h2>
+
+            </div>
+
+        </div>
+
+        <div class="content">
+
+            <div class="tank-box">
+
+                <h2>Water Tank</h2>
+
+                <div class="tank">
+
+                    <div class="water" id="water"></div>
+
+                </div>
+
+            </div>
+
+            <div class="system">
+
+                <h2>System Information</h2>
+
+                <table>
+
+                    <tr>
+                        <td>Controller</td>
+                        <td>ESP32</td>
+                    </tr>
+
+                    <tr>
+                        <td>Ultrasonic Sensor</td>
+                        <td>Connected</td>
+                    </tr>
+
+                    <tr>
+                        <td>Relay Module</td>
+                        <td>Active</td>
+                    </tr>
+
+                    <tr>
+                        <td>Water Pump</td>
+                        <td id="pump">Running</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <footer>
+
+            HYDROGUARD © 2026
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
